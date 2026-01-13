@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Basics Methods</title>
+    <p id="demo"></p>
+    <p id="day"></p>
+    <p id="count"></p>
+    <p id="name"></p>
+</head>
+<body>
+    <script>
+        var str ="WeLcoMe BaCk"
+        document.write(str.toUpperCase()+"<br>");
+        document.write(str.toLowerCase());
+        document.write("<br>");
+        document.write(str.startsWith('W'));
+        document.write("<br>");
+
+        var str1 ="Hello World";
+        var patt= new RegExp("World");
+        var res= patt.test(str1);
+        document.write(res+"<br>");
+         document.write("<br>");
+        
+
+        var str ="ConDingaL";
+        document.write(str.toUpperCase()+"<br>");
+        document.write(str.toLowerCase());
+            document.write("<br>");
+            document.write(str.startsWith('W'));
+            document.write("<br>");
+            document.write("<br>");
+
+
+        var str ="ViSual StuDIo";
+        document.write(str.toUpperCase()+"<br>");
+        document.write(str.toLowerCase());
+            document.write("<br>");
+            document.write(str.startsWith('V'));
+            document.write("<br>");
+
+
+
+        var colour =["Red","Green","Blue","Yellow","Purple","Orange"];
+        var text = "";
+        var i;
+        for(i=0;i<colour.length;i++){
+            text += colour[i] + "<br>";
+        }
+        document.getElementById("demo").innerHTML=text;
+
+        var day;
+        switch(new Date().getDay()){
+            case 0:
+                day="Sunday";
+                break;
+            case 1:
+                day="Monday";
+                break;
+                case 2:
+                    day="Tueusday";
+                    break;
+                    case 3:
+                        day="Wednesday";
+                        break;
+                        case 4:
+                            day="Thursday";
+                            break;
+                            case 5:
+                                day="Friday";
+                                break;
+                                case 6:
+                                    day="Saturday";
+                                    break;
+            }
+            document.getElementById("day").innerHTML="Today is "+day;
+
+            var counting=["1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20"];
+            
+            var text="";
+            var i;
+            for (i=0;i<counting.length;i++){
+                text +=counting[i] +"<br>";
+
+            }
+            document.getElementById("count").innerHTML=text;
+
+            var names=["Alice","Bob","Charlie","David","Eve","Frank","Grace","Hannah","Ivy","Jack"];
+            var text="";
+            var i;
+            for(i=0;i<names.length;i++){
+                text += names[i] + "<br>";
+            }
+            document.getElementById("name").innerHTML=text;
+
+        
+        </script>
+        </body>
+        
